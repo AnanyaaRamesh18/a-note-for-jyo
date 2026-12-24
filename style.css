@@ -1,0 +1,461 @@
+body {
+    background: radial-gradient(circle at top, #172B49, #081426 65%);
+    background-attachment: fixed;
+background-repeat: no-repeat;
+    color: #F5EEDB;
+    font-family: Georgia, serif;
+    text-align: center;
+    min-height: 100vh;
+    padding-top: 150px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #F5EEDB;
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px rgba(245, 238, 219, 0.2);
+}
+
+p {
+    font-size: 18px;
+    color: #B9C9E5;
+}
+.subtitle {
+    font-size: 15px;
+    color: #8298BA;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+.moon {
+    cursor: pointer;
+    font-size: 65px;
+    color: #F5EEDB;
+    margin-bottom: 25px;
+    text-shadow: 0 0 20px #B9C9E5, 0 0 40px rgba(185, 201, 229, 0.35);
+}
+.stars {
+    cursor: pointer;
+    color: #D9C9A3;
+    font-size: 22px;
+    letter-spacing: 12px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 12px #D9C9A3;
+}
+button {
+    background-color: transparent;
+    color: #F5EEDB;
+    border: 1px solid #B9C9E5;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    margin-top: 35px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #B9C9E5;
+    color: #081426;
+}
+#secret {
+    color: #D9C9A3;
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 0 20px;
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.appreciation {
+    max-width: 600px;
+    margin: 100px auto 50px;
+    padding: 30px;
+    border-top: 1px solid rgba(185, 201, 229, 0.3);
+}
+
+.appreciation h2 {
+    color: #D9C9A3;
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.appreciation p {
+    color: #B9C9E5;
+    font-size: 17px;
+    line-height: 1.9;
+}
+.divider {
+    color: #D9C9A3;
+    font-size: 22px;
+    letter-spacing: 8px;
+    margin: 60px auto;
+    text-align: center;
+}
+.little-things {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 30px;
+}
+
+.little-things h2 {
+    color: #D9C9A3;
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.little-things p {
+    color: #B9C9E5;
+    font-size: 17px;
+    line-height: 1.9;
+}
+.final-note {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 30px;
+    border-top: 1px solid rgba(185, 201, 229, 0.3);
+}
+
+.final-note h2 {
+    color: #D9C9A3;
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.final-note button {
+    margin-top: 20px;
+}
+
+#final-message {
+    color: #B9C9E5;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-top: 25px;
+    animation: fadeIn 2s ease;
+    text-shadow: 0 0 12px rgba(185, 201, 229, 0.25);
+}
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.stars {
+    animation: twinkle 3s ease-in-out infinite;
+}
+@keyframes floatMoon {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.moon {
+    animation: floatMoon 4s ease-in-out infinite;
+}
+footer {
+    text-align: center;
+    margin-top: 100px;
+    padding: 40px 20px;
+    border-top: 1px solid rgba(185, 201, 229, 0.2);
+}
+
+footer p {
+    color: #8298BA;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+footer span {
+    animation: floatMoon 4s ease-in-out infinite;
+    display: block;
+    color: #D9C9A3;
+    font-size: 24px;
+    margin-top: 15px;
+}
+@media (max-width: 600px) {    body {
+        padding: 100px 15px 30px;
+    }
+
+    .memories,
+    .photo-memories {
+        padding: 15px;
+    }
+
+    .memory-card {
+        padding: 18px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+    h1 {
+        font-size: 30px;
+    }
+
+    .appreciation,
+    .little-things,
+    .final-note {
+        padding: 20px;
+        margin: 50px auto;
+    }
+
+    .appreciation h2,
+    .little-things h2,
+    .final-note h2 {
+        font-size: 23px;
+    }
+
+    .moon {
+        font-size: 55px;
+    }
+}
+.eyebrow {
+    color: #D9C9A3;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+body {
+    animation: pageAppear 2s ease;
+}
+
+@keyframes pageAppear {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.appreciation,
+.little-things,
+.final-note {
+    background: rgba(255, 255, 255, 0.025);
+    border-radius: 18px;
+    backdrop-filter: blur(8px);
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#B9C9E5 1px, transparent 1px);
+
+    background-size: 100px 100px, 150px 150px;
+    background-position: 20px 30px, 70px 80px;
+    opacity: 0.35;
+}
+.appreciation,
+.little-things,
+.final-note {
+    transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.appreciation:hover,
+.little-things:hover,
+.final-note:hover {
+    transform: translateY(-5px);
+    border: 1px solid rgba(185, 201, 229, 0.25);
+}
+.date {
+    color: #8298BA;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    opacity: 0.8;
+}
+.signature {
+    color: #D9C9A3;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    letter-spacing: 1px;
+    margin-top: 25px;
+    opacity: 0.8;
+}
+button {
+    box-shadow: 0 0 0 rgba(185, 201, 229, 0);
+}
+
+button:hover {
+    box-shadow: 0 0 20px rgba(185, 201, 229, 0.25);
+    transform: translateY(-2px);
+}
+.scroll-hint {
+    color: #8298BA;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 45px;
+    animation: hintFloat 2s ease-in-out infinite;
+}
+
+@keyframes hintFloat {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+    50% {
+        transform: translateY(8px);
+        opacity: 1;
+    }
+}
+.memories {
+    max-width: 650px;
+    margin: 80px auto;
+    padding: 25px;
+}
+
+.memories h2 {
+    color: #D9C9A3;
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.memory-card {
+    background: rgba(185, 201, 229, 0.06);
+    border: 1px solid rgba(185, 201, 229, 0.15);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 18px 0;
+    transition: 0.3s ease;
+}
+
+.memory-card p {
+    color: #B9C9E5;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.memory-card:hover {
+    transform: translateY(-6px);
+    border-color: #D9C9A3;
+    box-shadow: 0 0 20px rgba(217, 201, 163, 0.12);
+}
+.sparkle {
+    display: block;
+    color: #D9C9A3;
+    font-size: 25px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 12px #D9C9A3;
+}
+.dedication {
+    color: #D9C9A3;
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+.signature {
+    color: #D9C9A3;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-top: 18px;
+    opacity: 0.95;
+}
+#star-message {
+    color: #D9C9A3;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 20px auto;
+    animation: fadeIn 2s ease;
+}
+#moon-message {
+    color: #D9C9A3;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 15px auto 25px;
+    animation: fadeIn 2s ease;
+}
+.dedication-note {
+    color: #8298BA;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-top: -18px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+body {
+    background-size: 200% 200%;
+    animation: pageAppear 2s ease, backgroundGlow 15s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundGlow {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+.photo-memories {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 25px;
+}
+
+.photo-memories h2 {
+    color: #D9C9A3;
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.photo-card {
+    background: rgba(185, 201, 229, 0.06);
+    border: 1px solid rgba(185, 201, 229, 0.2);
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.photo-card img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    display: block;
+    margin: auto;
+}
+
+.photo-card p {
+    color: #B9C9E5;
+    font-size: 16px;
+    margin-top: 20px;
+}
+@media (max-width: 600px) {
+    p {
+        padding-left: 5px;
+        padding-right: 5px;
+        line-height: 1.8;
+    }
+
+    h1 {
+        line-height: 1.4;
+    }
+}
